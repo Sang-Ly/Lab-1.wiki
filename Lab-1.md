@@ -4,4 +4,6 @@ Welcome to the Lab-1 wiki!
 We are creating a team class project (Lab 1). The project is based on smart IOT system that we will use to monitor and display the weather system and human pulse beats. The materials that we will use to complete this task are; we will be using a Temperature Sensor, Light Sensor, UV Sensor, Barometer Sensor, Dust Sensor and lastly Pulse Sensor. Along with Arduino to program our sensor and ThingSpeak for visualization.
 
 ###  Objectives
-The objective for this team project (Lab 1) is to integrate all the component into a working system and creating a visualization on ThingSpeak and LCD monitor. ThingSpeak and LCD Monitor will display the temperature, humidity, dust, light, ultra violet ray and pulses coming from our sensor. 
+The objective for this team project (Lab 1) is to integrate all the materials component into a working system. We will provide a visualization on ThingSpeak and LCD monitor, so the users can view the incoming data at real time. The data will include the temperature, humidity, dust, light, ultra violet ray and pulses. All the data will be coming from our sensors.
+
+### Approach/Method
