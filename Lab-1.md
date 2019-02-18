@@ -11,3 +11,8 @@ The approach we used to accomplish this given task (Lab 1) were: testing each of
 
 ### Workflow
 We adjust each component sensor separately until it is fully functional and complete before we moved onto the next component. First we assemble the Temperature Sensor: connecting the sensor hardware and Arduino to the power supply. Afterward we began our coding to activate the Temperature Sensor, once the sensor is fully activated we display the result on the LCD and transfer real time data of the temperature to ThingSpeak. The following process we took after the Temperature Sensor were assembling the Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Safe Sensor, and on/off button.  
+
+### Circuit Diagram
+
+### Parameter 
+In our team class project (Lab 1) we had to include the parameter ThingSpeak to allow us to transmit data from our sensors to ThingSpeak Cloud, so we could have real time visualization of the data. We also included internet WiFi and Adafruit parameter in our program to allow the connection of our data to be transmitted to ThingSpeak cloud services and visual output data in Arduino respectively. 
