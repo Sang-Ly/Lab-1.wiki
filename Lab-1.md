@@ -7,3 +7,4 @@ We are creating a team class project (Lab 1). The project is based on smart IOT 
 The objective for this team project (Lab 1) is to integrate all the materials component into a working system. We will provide a visualization on ThingSpeak and LCD monitor, so the users can view the incoming data at real time. The data will include the temperature, humidity, dust, light, ultra violet ray and pulses. All the data will be coming from our sensors.
 
 ### Approach/Method
+The approach we used to accomplish this task were to test each of our sensor individually to make sure the component is properly working.   
