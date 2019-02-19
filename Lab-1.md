@@ -10,9 +10,24 @@ The objective for this team project (Lab 1) is to integrate all the materials co
 The approach we used to accomplish this given task (Lab 1) were: testing each of our sensor individually to ensure the component is properly functional. First, we started with the Temperature Sensor. We assembled the Temperature Sensor hardware together with the given power supply. We then code in Arduino and connected to WiFi, so we could transfer data in real time to both the LCD and ThingSpeak and display them to the user. Following the Temperature Sensor, we assembled the Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, and Pulse Sensor. Then, We incorporated the Safe Sensor and An on/off button.  
 
 ### Workflow
-We adjust each component sensor separately until it is fully functional and complete before we moved onto the next component. First we assemble the Temperature Sensor: connecting the sensor hardware and Arduino to the power supply. Afterward we began our coding to activate the Temperature Sensor, once the sensor is fully activated we display the result on the LCD and transfer real time data of the temperature to ThingSpeak. The following process we took after the Temperature Sensor were assembling the Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Safe Sensor, and on/off button.  
+We adjust each component sensor separately until it is fully functional and complete before we moved onto the next component. First we assemble the Temperature Sensor: connecting the sensor hardware and Arduino to the power supply. Afterward we began our coding to activate the Temperature Sensor, once the sensor is fully activated we display the result on the LCD and transfer real time data of the temperature to ThingSpeak. The following process we took after the Temperature Sensor were, assembling the Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Safe Sensor, and on/off button.
 
 ### Circuit Diagram
+**Temperature sensor**    
+<a href="http://tinypic.com?ref=2q1x83b" target="_blank"><img src="http://i65.tinypic.com/2q1x83b.jpg" border="0" alt="Image and video hosting by TinyPic"></a>   
+This circuit diagram is how we connect our hardware component for our temperature sensor to measure the temperature and humidity. We connected the temperature sensor onto the power sources and connected the Arduino to the power sources as well.     
+
+**Barometer sensor**  
+<a href="http://tinypic.com?ref=68vhc4" target="_blank"><img src="http://i68.tinypic.com/68vhc4.png" border="0" alt="Image and video hosting by TinyPic"></a>  
+This circuit diagram is how we connect our hardware component for our barometer sensor to measure atmospheric pressure. We first connected the barometer to the power sources and Arduino.    
+
+**Dust sensor**  
+<a href="http://tinypic.com?ref=vyt6w4" target="_blank"><img src="http://i65.tinypic.com/vyt6w4.jpg" border="0" alt="Image and video hosting by TinyPic"></a>  
+This circuit diagram is how we connect our hardware component for our Dust sensor to measure surrounding dust particle. We first connected our sensor to a power sources and to the Arduino.    
+
+**Light sensor**      
+![](https://github.com/Gnkhakimova/CS5590-IoT/blob/master/ICPs/ICP-3/Screenshots/Light%20sensor.JPG?raw=true)  
+We connected the same thing for the light sensor however no diagram for the light sensor.
 
 ### Parameter 
 In our team class project (Lab 1) we had to include the parameter ThingSpeak to allow us to transmit data from our sensors to ThingSpeak Cloud, so we could have real time visualization of the data. We also included internet WiFi and Adafruit parameter in our program to allow the connection of our data to be transmitted to ThingSpeak cloud services and visual output data in Arduino respectively. The other parameter we had to include were the Temperature Sensor, Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Pulse Sensor, Safe Sensor, and an on/off button.
