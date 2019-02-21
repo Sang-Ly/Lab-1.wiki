@@ -33,6 +33,11 @@ This circuit diagram is how we connect our hardware component for our Light Sens
 <a href="http://tinypic.com?ref=9fr5lk" target="_blank"><img src="http://i65.tinypic.com/9fr5lk.png" border="0" alt="Image and video hosting by TinyPic"></a>
 This circuit diagram is how we connect our hardware component for our Pulse Sensor which is used to detect the user pulse beat. First we connected the Pulse Sensor to the power sources and Arduino.
 
+**Safe Sensor**
+<a href="http://tinypic.com?ref=a3leo3" target="_blank"><img src="http://i63.tinypic.com/a3leo3.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+<a href="http://tinypic.com?ref=1626wix" target="_blank"><img src="http://i63.tinypic.com/1626wix.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+This circuit diagram is how we connect our hardware component for our Safe Sensor which is used show an alert. Red color LED will blink when danger is occurring and green color LED will blink when safe.
+
 ### Parameter 
 In our team class project (Lab 1) we had to include the parameter ThingSpeak to allow us to transmit data from our sensors to ThingSpeak Cloud, so we could have real time visualization of the data. We also included internet WiFi and Adafruit parameter in our program to allow the connection of our data to be transmitted to ThingSpeak cloud services and visual output data in Arduino respectively. The other parameter we had to include were the Temperature Sensor, Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Pulse Sensor, Safe Sensor, and an on/off button.
 
