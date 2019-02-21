@@ -1,7 +1,7 @@
 Welcome to the Lab-1 wiki!
 
 ### Introduction
-We are creating a team class project (Lab 1). The project is based on smart IOT system that we will use to monitor and display the weather system and human pulse beats. The materials that we will use to complete this task are; we will be using a Temperature Sensor, Light Sensor, UV Sensor, Barometer Sensor, Dust Sensor, Pulse Sensor, Safe Sensor, and lastly on/off button. Along with the sensors, we used Arduino to program our sensor and transfer the sensor's data to ThingSpeak for visualization.
+We are creating a team class project (Lab 1). The project is based on smart IOT system that we will use to monitor and display the weather system and human pulse beats. The materials that we will use to complete this task are; we will be using a Temperature Sensor, Light Sensor, UV Sensor, Barometer Sensor, Dust Sensor, Pulse Sensor, Safe Sensor, and lastly on/off button. Along with the sensors, we used Arduino to program our sensor and transfer the sensor's data to ThingSpeak and transfer our data from ThingSpeak to Adafruit for visualization.
 
 ###  Objectives
 The objective for this team project (Lab 1) is to integrate all the materials component into a working system. We will provide a visualization on ThingSpeak and LCD monitor, so the users can view the incoming data at real time. The data will include the temperature, humidity, dust, light, ultra violet ray and pulses. All the data will be coming from our sensors.
@@ -37,4 +37,4 @@ This circuit diagram is how we connect our hardware component for our Pulse Sens
 In our team class project (Lab 1) we had to include the parameter ThingSpeak to allow us to transmit data from our sensors to ThingSpeak Cloud, so we could have real time visualization of the data. We also included internet WiFi and Adafruit parameter in our program to allow the connection of our data to be transmitted to ThingSpeak cloud services and visual output data in Arduino respectively. The other parameter we had to include were the Temperature Sensor, Barometer Sensor, Light Sensor, Dust Sensor, UV Sensor, Pulse Sensor, Safe Sensor, and an on/off button.
 
 ### Conclusion
-Conclusion for this team class project (Lab 1). As a team we were able to integrate all the sensors component and display the following data to the LCD monitor. The temperature, atmospheric pressure, humidity, dust measurement, light, ultra violet ray, and a safe alert message.  
+Conclusion for this team class project (Lab 1). As a team we were able to integrate all the sensors component and display the following data to the LCD monitor. The temperature, atmospheric pressure, humidity, dust measurement, light, ultra violet ray, and a safe alert message. We are able to reset our LCD by pressing the button. We transfer our data from ThingSpeak to Adafruit using Node.js to show visualization. 
