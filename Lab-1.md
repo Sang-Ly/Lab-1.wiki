@@ -4,7 +4,7 @@ Chukka,Murali Krishna Sai - ID 2
 Ly,Sang Minh - ID 5  
 Gulnoza Khakimova - ID 3   
 
-[Source Code](https://github.com/Gnkhakimova/CS5590-IoT/tree/master/Labs/LAB-1/Source%20Code)  
+[Source Code](https://github.com/Sang-Ly/Lab-1)  
 [Video ](https://www.youtube.com/watch?v=y_TuVFwQ6WI&list=PLzEqQ3Qx_92JVtn-llHPITBbcmTdGSC67)  
 
 ### Introduction
